@@ -1,0 +1,41 @@
+{
+  "suite_id": "wzorzec_uniwersalny_webapp",
+  "description_pl": "Uniwersalny szablon testów L1+L2+L3 dla dowolnej aplikacji webowej (np. <OWNER_DOMAIN> lub Tier-2)",
+  "layer1_contract": {
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "required_selectors": ["body"]
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "required_selectors": ["body"]
+      }
+    ],
+    "meeting_redaction_check": {
+      "enabled": false
+    }
+  },
+  "layer2_midscene": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "visual_assertions": [
+      {
+        "id": "vis_no_blank_screen",
+        "prompt": "Czy strona wyświetla czytelną zawartość i nie jest pustym ekranem błędu?",
+        "expected": true
+      }
+    ],
+    "query_summary_prompt": "Opisz jednym zdaniem główny widok aplikacji i zgłoś ewentualne błędy układu."
+  },
+  "layer3_browser_use": {
+    "max_steps": 5,
+    "use_vision": true,
+    "persona_mission": "Otwórz stronę {{BASE_URL}}, zidentyfikuj główny nagłówek i dostępne przyciski nawigacji, a następnie zwróć krótkie podsumowanie działania strony.",
+    "expected_result_keywords": []
+  }
+}

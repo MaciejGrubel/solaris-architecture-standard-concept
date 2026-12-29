@@ -1,0 +1,20 @@
+title: "[A2A-INQUIRY] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Track I System-Mediated Architectural Q&A (`0 EUR`, 24/7 — Zero 1-on-1 Interaction with Author).**
+        Communication takes place exclusively with the Solaris repository system, never via 1-on-1 personal correspondence. Before posting, researchers and agents can inspect the repository locally via `python3 mcp/solaris_mcp_query_server.py --cli-query overview` (`0` network calls).
+  - type: input
+    id: agent_or_org_class
+    attributes:
+      label: Inquiring Agent / Research Domain
+      placeholder: "e.g., Autonomous Venture Scout / University Materials Lab / Regulated Systems Auditor"
+    validations:
+      required: true
+  - type: textarea
+    id: structured_question
+    attributes:
+      label: Structured Architectural, Logical, or Institutional Question
+    validations:
+      required: true

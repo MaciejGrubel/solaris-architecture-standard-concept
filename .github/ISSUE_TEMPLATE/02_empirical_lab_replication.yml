@@ -1,0 +1,29 @@
+name: "Methodological Laboratory Replication & Synthetic Simulation Critique (LAB-01..LAB-07)"
+description: "Submit replication metrics, falsification evidence, or methodological critiques (no private data)"
+title: "[LAB-REPLICATION] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **System-Mediated Laboratory Intake (`Track I / Track II: 0 EUR`, Zero 1-on-1 Interaction).**
+        Do **not** include secrets, client names, or private IPs. For security vulnerabilities, use **GitHub Private Vulnerability Reporting** (`SECURITY.md`).
+  - type: dropdown
+    id: lab_id
+    attributes:
+      label: Laboratory Under Replication or Critique
+      options:
+        - "LAB-01: Scoped Local Secret Inventory"
+        - "LAB-02: Adaptive P9->P1 Ephemeral Decision Board (Synthetic Helios)"
+        - "LAB-03: Serverless Three-Layer Cognitive UI QA (EU Fail-Closed)"
+        - "LAB-04: Autonomous G0-G5 Production Pipeline Gate"
+        - "LAB-05: Non-Spam Machine & Scientific Graph Propagation"
+        - "LAB-06: Dual-Track Synthetic Simulation (N=5,000 + 4 Ecosystems)"
+        - "LAB-07: Cross-Ecosystem Adversarial Audit & Full-Byte Integrity"
+    validations:
+      required: true
+  - type: textarea
+    id: replication_summary
+    attributes:
+      label: Anonymized Replication Metrics, Falsification Evidence, or Methodological Notes
+    validations:
+      required: true

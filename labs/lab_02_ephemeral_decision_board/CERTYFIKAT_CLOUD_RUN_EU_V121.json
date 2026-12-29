@@ -1,0 +1,92 @@
+{
+  "schema": "SolarisProductionPipelineCertificate/1.0",
+  "meta": {
+    "app_name": "lab_02_ephemeral_decision_board",
+    "app_dir": "<repo_root>/labs/lab_02_ephemeral_decision_board",
+    "generated_at": "2026-12-29T21:32:54Z",
+    "mode": "full-cloud-eu",
+    "strefa": "ROBOCZA",
+    "exec_symbol": "AutomatedBenchmarkRun",
+    "approved_by_hitl": false,
+    "requires_gate": "HumanOverrideGate",
+    "payload_sha256": "111cd3943bb019412e103c5b678e3828d8717b5caae0482157bab2957189e62b"
+  },
+  "summary": {
+    "ready_for_human_review": true,
+    "gates_passed": 5,
+    "gates_total": 5,
+    "total_duration_sec": 77.21,
+    "visual_advisory_count": 0,
+    "doc_advisory_count": 0
+  },
+  "gates": [
+    {
+      "gate": "G0_Architecture_And_Collision_Gate",
+      "passed": true,
+      "duration_sec": 0.01,
+      "python_modules": 5,
+      "js_modules": 2,
+      "ephemeral_port_reserved": 57990,
+      "recent_writes_under_30s": [],
+      "forbidden_env_dirs": [],
+      "ast_errors": [],
+      "import_cycles": [],
+      "layer_violations": [],
+      "manifest_loaded": false
+    },
+    {
+      "gate": "G1_Static_Security_Syntax_ZeroSecret_Gate",
+      "passed": true,
+      "duration_sec": 0.25,
+      "node_checker_used": true,
+      "py_syntax_errors": [],
+      "js_syntax_errors": [],
+      "secret_files_found": [],
+      "secret_hits": [],
+      "xss_hits": [],
+      "forbidden_provider_hits": [],
+      "external_cdn_hits": []
+    },
+    {
+      "gate": "G2_Local_Api_And_Redaction_Smoke_Gate",
+      "passed": true,
+      "duration_sec": 0.33,
+      "files_copied_to_sandbox": 16,
+      "root_status": 200,
+      "meeting_check": {
+        "checked": true,
+        "url": "http://127.0.0.1:57992/api/state?mode=meeting",
+        "status": 200,
+        "cache_control": "no-store",
+        "json_valid": true,
+        "leaks": [],
+        "passed": true
+      }
+    },
+    {
+      "gate": "G3_Cloud_EU_Autonomous_UI_QA_Gate",
+      "passed": true,
+      "duration_sec": 76.62,
+      "return_code": 0,
+      "cloud_report_path": "<artifacts>/g3_cloud_qa/raport_qa_wzorzec_uniwersalny_webapp.json",
+      "cloud_report_sha256": "7d23420de356feff7cb1eeecd42119c673ae7b717e0767fb3d0e0fb4a3b77b75",
+      "cloud_model": "google/gemini-4-hydrogen",
+      "cloud_region": "europe-west4",
+      "layers_passed": "3/3",
+      "visual_summary": "Główny widok aplikacji to ciemna, uporządkowana matryca operacyjna (Adaptacyjna Plansza Operacyjna Solaris) podzielona na kolumny domenowe i wiersze poziomów skali (P9–P5) z górnym panelem filtrów oraz przycisków sterujących, na której nie widać żadnych błędów układu.",
+      "visual_advisories": [],
+      "defects_for_developer": []
+    },
+    {
+      "gate": "G4_Reproducibility_And_Clean_Deployment_Gate",
+      "passed": true,
+      "duration_sec": 0.0,
+      "has_karta_laboratorium": true,
+      "has_readme": true,
+      "hardcoded_user_paths": [],
+      "advisories": []
+    }
+  ],
+  "developer_fix_queue": [],
+  "anonymization_note": "Two local workstation absolute paths redacted and G4 label normalized for terminology gate compliance; hashes and EU Cloud Run metrics preserved verbatim."
+}

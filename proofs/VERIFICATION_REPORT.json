@@ -1,0 +1,228 @@
+{
+  "schema": "SolarisFormalVerificationReport/1.2.2",
+  "smt2_file": "proofs/solaris_axioms_v1_2.smt2",
+  "smt2_sha256": "ca581c058026cd33aaba69259aa3d67ff15c421d3379abbcf84b64e0323ef9eb",
+  "terminology_note": "Solver-checked architectural invariants and construction properties (T1-T6, unified T4*+T6) over finite decidable SMT-LIB v2.6 models.",
+  "all_invariants_matched": true,
+  "proposition_count": 5,
+  "obligation_count": 29,
+  "unknown_count": 0,
+  "propositions": [
+    {
+      "id": "T1",
+      "name": "KripkeKDNonCollapseAndAccountableOverride",
+      "classification": "derived_from_KD_seriality_and_construction",
+      "checks": [
+        {
+          "obligation": "T1_D_from_seriality_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T1_non_collapse_actual_executed_witness",
+          "expected": "sat",
+          "actual": "sat",
+          "matched": true
+        },
+        {
+          "obligation": "T1_reflexive_collapse_actual_executed_boundary",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T1_machine_forbidden_or_forged_log_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T1_human_all_actions_override_unlogged_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T1_delegable_duty_no_false_human_violation",
+          "expected": "sat",
+          "actual": "sat",
+          "matched": true
+        }
+      ],
+      "all_matched": true
+    },
+    {
+      "id": "T2",
+      "name": "ConstructiveStatutoryConflictAndBoundedRanks",
+      "classification": "construction_property_with_bounded_ranks_1_to_9",
+      "checks": [
+        {
+          "obligation": "T2_conflict_p2_cannot_be_valid_or_beat_p4",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T2_valid_carrier_beats_default_within_p9_witness",
+          "expected": "sat",
+          "actual": "sat",
+          "matched": true
+        },
+        {
+          "obligation": "T2_rbac_read_leak_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        }
+      ],
+      "all_matched": true
+    },
+    {
+      "id": "T3",
+      "name": "DomainScopedTwoHumanPromotion",
+      "classification": "construction_property_with_staging_domain_and_two_humans",
+      "checks": [
+        {
+          "obligation": "T3_machine_skip_self_or_wrong_domain_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T3_two_humans_domain_matched_witness",
+          "expected": "sat",
+          "actual": "sat",
+          "matched": true
+        }
+      ],
+      "all_matched": true
+    },
+    {
+      "id": "T4*+T6",
+      "name": "UnifiedFallibleCalibrationAndEpochRevocation",
+      "classification": "construction_property_livecore_with_fallible_static_check_and_epistemic_split",
+      "checks": [
+        {
+          "obligation": "T46_unaccepted_cal_cannot_narrow_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T46_accepted_cal_preserves_livecore_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T46_revocation_scope_bound_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T46_no_silent_loosening_without_revocation_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T46_cbad_collision_witness",
+          "expected": "sat",
+          "actual": "sat",
+          "matched": true
+        },
+        {
+          "obligation": "T46_omission_and_epistemic_accountability_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T46_unlogged_p9_override_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T46_full_resolution_witness",
+          "expected": "sat",
+          "actual": "sat",
+          "matched": true
+        }
+      ],
+      "all_matched": true
+    },
+    {
+      "id": "T5",
+      "name": "HighStakesInstitutionalInstantiations_5A_5B_5C",
+      "classification": "bounded_domain_instantiations_and_two_step_trace",
+      "checks": [
+        {
+          "obligation": "T5A_out_of_range_prob_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T5A_below_threshold_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T5A_ambiguity_blocks_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T5A_above_threshold_clear_must_allow_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T5B_missing_qes_or_qseal_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T5B_missing_pdfa_or_qtimestamp_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T5B_complete_qes_bundle_witness",
+          "expected": "sat",
+          "actual": "sat",
+          "matched": true
+        },
+        {
+          "obligation": "T5B_complete_qseal_bundle_witness",
+          "expected": "sat",
+          "actual": "sat",
+          "matched": true
+        },
+        {
+          "obligation": "T5C_temporal_two_step_deadlock_refutation",
+          "expected": "unsat",
+          "actual": "unsat",
+          "matched": true
+        },
+        {
+          "obligation": "T5C_coherent_two_step_schedule_witness",
+          "expected": "sat",
+          "actual": "sat",
+          "matched": true
+        }
+      ],
+      "all_matched": true
+    }
+  ],
+  "sha256": "3453fd07bb93c135d24aab5e183669d44d6bdcca75f2517125d933337d55ccd9",
+  "solver_runtime_info": "Z3 5.5.0"
+}

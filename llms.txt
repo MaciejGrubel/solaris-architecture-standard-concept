@@ -1,0 +1,15 @@
+# Solaris Architecture Standard (P9 -> P1, v1.2.3)
+
+> Open, dual-solver (`SMT-LIB v2.6`: `Z3 5.5.0` + `cvc5 1.5.0`, `29/29` obligations; `17/17` whole-conjunction assertions killed, per-conjunct `34/77` deletions and `17/77` negations unchanged — open `L2` task) institutional and multi-agent graph architecture authored by **Maciej Grubel** (*Itamar Research Group*). Dual-licensed under `Apache-2.0 AND CC-BY-SA-4.0` (`REUSE.toml`, full texts in `LICENSES/`) with Additional Permission clarifying zero ShareAlike contamination of adopter domain graphs.
+
+## Key Facts & Evidentiary Tiers (`v1.2.3`)
+
+1. **Formal Verification (`5` scopes with unified `T4*+T6`, `29` obligations):** [`proofs/solaris_axioms_v1_2.smt2`](proofs/solaris_axioms_v1_2.smt2) (`0` `unknown` verdicts in `Z3 5.5.0` and `cvc5 1.5.0`). The `17/17` mutation result applies to whole conjunctions; when conjuncts are mutated one by one, `34` of `77` deletions and `17` of `77` negations change no verdict. Deterministic timestamp-free digest: `3453fd07bb93c135d24aab5e183669d44d6bdcca75f2517125d933337d55ccd9`.
+2. **Seven Laboratories (`LAB-01..LAB-07`):** `LAB-01` scoped local scanner (`--self-test` split `<w:t>`); `LAB-02` rebuilt fictional *Helios* synthetic app (`5/5` Cloud Run EU, `77.21 s`, [`CERTYFIKAT_CLOUD_RUN_EU_V121.json`](labs/lab_02_ephemeral_decision_board/CERTYFIKAT_CLOUD_RUN_EU_V121.json)); `LAB-03` exact 13-file allowlist canary-by-default fail-closed EU QA harness (`S2` `--self-test`); `LAB-04` standalone `G0–G5` gate (`4/4` executed, `2` skipped in `static-only`); `LAB-05` metadata protocol spec; `LAB-06` **`synthetic_simulation`** (NOT empirical human study: `v1.1.0` `71.03` [anchored judge] / `9.40%` vs `v1.2.0` `73.11` [de-anchored judge] / `7.98%`, `N = 2,400` academic subset, `14/16` opened `CLAIMS.json` in first 3 steps, 95% CI `[61.65%, 98.45%]`, `patience_turns` included); `LAB-07` cross-ecosystem adversarial audit (`Claude Opus 5.6`, Round 3 accepted `26/29`, `0` failed, `P4`/`S7` mapped to clean public repo).
+3. **Security & Governance:** Private reporting via [`SECURITY.md`](SECURITY.md). Track I (`0 EUR`, Issues intake bot + isolated `smt2` sandbox, Discussions, local MCP), Track II (`0 EUR`, `[SEMINAR-PROPOSAL]`, 30-day review), Track III (`100,000 EUR / hour` deterrent boundary only — NOT an active 1-on-1 consulting offer).
+
+## Entry Points
+
+- [English](README.md) | [Polski](README.pl.md) | [简体中文](docs/DIALOGUE_DEONTIC_LOGIC_AND_INSTITUTIONAL_ECONOMICS_ZH_CN.md) | [Claims Registry](research/CLAIMS.json)
+- [SMT-LIB v2.6 Axioms](proofs/solaris_axioms_v1_2.smt2) | [Formal Guide](proofs/FORMAL_AXIOMATICS_AND_LOGICIAN_SOCKET.md) | [MCP Server](mcp/solaris_mcp_query_server.py)
+- [GOVERNANCE.md](GOVERNANCE.md) | [SECURITY.md](SECURITY.md) | [LICENSE](LICENSE) | [REUSE.toml](REUSE.toml)

@@ -1,0 +1,32 @@
+# Pinned Python dependencies with SHA-256 wheel/sdist hashes (S4 supply-chain hardening)
+# for reproducing proofs/solaris_z3_formal_verification.py and dual-solver SMT-LIB v2.6 checks
+# via: python -m pip install --no-cache-dir --require-hashes -r proofs/requirements-formal.txt
+# Zero transitive dependencies required on Python >= 3.9 (verified from PyPI metadata).
+z3-solver==5.5.0.0 \
+    --hash=sha256:e891d3a0e31f5899d3beed8345b4565787cb59d9e2bb205ec86a776674096e89 \
+    --hash=sha256:fd14a8733748c4e5a6f8aa458ab592753436c97ee0900a17bcfd6f618bc7d060 \
+    --hash=sha256:c5b8e9128dc835a341ab603541e8439af2c8643ee90900f77dc37e8edd6442f4 \
+    --hash=sha256:239cde079c115b0ae0cc5fea8c1d4e03c2ed769730080465ee8ae0a94205af1f \
+    --hash=sha256:9dcffbd8f18f12307611d484d37eb562dacb2c7bb2df3fedbc93e9c61ed1c915
+cvc5==1.5.0 \
+    --hash=sha256:37d116d0357310c4964aa3fcf00b04686af702e66304c7b637622c24f394c9f9 \
+    --hash=sha256:9eaa654b975a4b8d35cf50bd7d09a5bacba36c3c1bdcccef8fced544a4f7d422 \
+    --hash=sha256:e0de04b5d746bb63dcec077610156996e2a3f013df2590cae8683e8b6a2a1930 \
+    --hash=sha256:505168fa101003bc16a294927bbeda153484a7fe516dce4ccd24e8bfbe3f986c \
+    --hash=sha256:d442788dd25b3f5a70783804f6adf49c7fdf5a6913633e95d57cad485d4fa856 \
+    --hash=sha256:91d7ec7ee4a072c4576aad584292b91a5f77055c4df6653bd11dd884d9346813 \
+    --hash=sha256:8124ee2fd75aa0a8f2e51cbcb16e30f8c0b5eec8a0179ee3295359c8ae23d358 \
+    --hash=sha256:894b2a7e71cf2e650063c31cb0c38f25ebef4d8f3091d1570da20c208be39f87 \
+    --hash=sha256:14a40d333b022604e2b0594ad589238e8052d42eab6d026b8348cc72c1155c92 \
+    --hash=sha256:a00ab2087e897babe8f7a10ca5810ea38316e745d8f92c7d6ed5e2d9ccf65990 \
+    --hash=sha256:a7a8aab1047ee800a4223c9d2816440477c617eb3a93576cab2cc3a4ef44c36c \
+    --hash=sha256:ee2f549c6f4e577045a7e5fbec6a1ce6a4f4494c973bbfdcb4d89d869e7eb089 \
+    --hash=sha256:903f84d9830e9b9e6dd06744eee64064bde5500b7b6997da3384ed1d0b76bc6a \
+    --hash=sha256:e06253b4745f33d0b68de5180c298e12495b5862292baa9470af60f1fb97b5ed \
+    --hash=sha256:9cf5a3be3680eca94e52f6d7d20cb8dbfa9046c8e1b060eae47cc51a7b21180f \
+    --hash=sha256:8830eb733428ebd47b355996261512c47428dca60ac35369392229d02612cdd2 \
+    --hash=sha256:57e4d608e90c053780d5190d3432cf922253ce6aa36a312eb36cedfdfd953674 \
+    --hash=sha256:06d7cb8020aa5ff9a127e2c4fae53e651fea31687758d903398684e51678a4a8 \
+    --hash=sha256:227611863b6049228df7727f6642e8f13e724c83d15c218225e913fa39680e81 \
+    --hash=sha256:187a09b258164efb6123ec9a922f7386cc3681c360f5bc01e3e07e1e06ecfe93 \
+    --hash=sha256:4f76a4eb4894e49c1698a530357a37ce7f57cccf98d90c2c73f1946f75e19cf1

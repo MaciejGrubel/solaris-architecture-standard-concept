@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "solaris-mcp-server": {
+      "transport": "stdio",
+      "command": "python3",
+      "args": [
+        "mcp/solaris_mcp_query_server.py"
+      ],
+      "declarativeAnnotations": {
+        "networkEgress": false,
+        "filesystemWrite": false,
+        "note": "Declarative server behavior description; host runtime enforces sandboxing."
+      },
+      "runtimeDependencies": "Python 3 standard library only",
+      "description": "Read-only, zero-network local MCP Query Server (JSON-RPC 2.0 stdio + --cli-query) for the Solaris Architecture Standard v1.2.3 (P9->P1): dual-solver Z3/cvc5 T1..T5 + unified T4*+T6 verification (29/29, 17/17 whole-conjunction killed; 34/77 del & 17/77 neg per conjunct open L2), LAB-01..LAB-07, and Three-Track Governance.",
+      "tools": [
+        {
+          "name": "query_solaris_specification",
+          "description": "Query structured specification sections by topic.",
+          "parameters": {
+            "topic": [
+              "overview",
+              "authorship",
+              "economics",
+              "logician-socket",
+              "governance",
+              "claims",
+              "z3"
+            ]
+          }
+        },
+        {
+          "name": "get_verified_z3_certificate",
+          "description": "Return and cryptographically verify the deterministic Z3/SMT-LIB v2.6 verification report JSON (T1-T6)."
+        }
+      ]
+    }
+  }
+}

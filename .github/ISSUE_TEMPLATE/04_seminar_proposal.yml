@@ -1,0 +1,21 @@
+name: "Track II Institutional Research Seminar Proposal (0 EUR)"
+description: "Formal university department or Science & Technology Park seminar proposal (30-day asynchronous review window)"
+title: "[SEMINAR-PROPOSAL] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Track II Accredited Institutional Seminar (`0 EUR`, Zero 1-on-1 Solicitation):**
+        Submit institutional seminar proposals via this structured form ([`GOVERNANCE.md`](https://github.com/MaciejGrubel/solaris-architecture-standard-concept/blob/main/GOVERNANCE.md)). Proposals are reviewed asynchronously within a 30-day window.
+  - type: input
+    id: institution_name
+    attributes:
+      label: University / Research Institute / Science Park
+    validations:
+      required: true
+  - type: textarea
+    id: seminar_scope
+    attributes:
+      label: Proposed Topic, Formal Logic / Economics Scope, and Institutional Format
+    validations:
+      required: true

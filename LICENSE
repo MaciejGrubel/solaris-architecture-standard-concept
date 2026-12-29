@@ -1,0 +1,33 @@
+# Dual-Licensing Notice (`Apache-2.0 AND CC-BY-SA-4.0`) — Solaris Architecture Standard (`v1.2.3`)
+
+Copyright (c) 2026 **Maciej Grubel** (*Itamar Research Group*).
+
+This repository uses a strict dual-license split mapped file-by-file in [`REUSE.toml`](REUSE.toml). Complete, unmodified legal texts are bundled inside [`LICENSES/`](LICENSES/):
+
+1. **Software, Schemas, Formal Proofs, Workflows, Machine-Readable Metadata & Laboratories — `Apache-2.0`**  
+   Applies to all files mapped to `Apache-2.0` in `REUSE.toml` (including `*.py`, `*.js`, `*.mjs`, `*.sh`, `*.command`, `*.smt2`, `*.cypher`, `*.json`, `*.yml`, `*.yaml`, `*.cff`, `*.toml`, `*.html`, `*.css`, `Dockerfile`, `.github/**`, `mcp/**`, `research/**`, `schema/**`, `scripts/**`, and `labs/**`).  
+   Full license text: [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt).
+
+2. **Narrative Documentation & Architecture Prose — `CC-BY-SA-4.0`**  
+   Applies to all prose documents mapped to `CC-BY-SA-4.0` in `REUSE.toml` (including `README.md`, `README.pl.md`, `GOVERNANCE.md`, `SECURITY.md`, `AGENTS.md`, `CLAUDE.md`, `llms.txt`, `llms-full.txt`, `proofs/*.md`, and `docs/**`).  
+   Full license text: [`LICENSES/CC-BY-SA-4.0.txt`](LICENSES/CC-BY-SA-4.0.txt).
+
+---
+
+## Additional Permission (No ShareAlike Contamination of Adopter Domain Graphs)
+
+Separate from the licenses above, the copyright holder grants the following **Additional Permission** (not an additional restriction; public repository content remains fully subject to `Apache-2.0` and `CC-BY-SA-4.0` without restriction on reading, indexing, or automated analysis):
+
+> You may instantiate, reference, or adapt the structural layer definitions (`P1–P9`), node labels, relationship names, and short descriptive labels from this repository inside private or commercial Neo4j/graph databases, internal software, and domain knowledge bases **without** triggering `CC-BY-SA-4.0` ShareAlike obligations on your own domain data, institutional archives, rules, or operational records.
+
+*Legal Scope Note:* This permission clarifies the copyright holder's intent regarding derivative works of the standard's prose descriptions. Actual legal title and protection of any adopter's proprietary domain graphs, trade secrets, or database rights depend on applicable law and the adopter's contracts (including employment, client, and data-protection agreements).
+
+---
+
+## Data Custody Scope Statement (Separate from Licensing)
+
+- **Local CLI Tools (`scripts/`, `mcp/`, `labs/lab_01`, `labs/lab_02`, `labs/lab_04`, `proofs/`):** Operate locally without transmitting user data to the repository author.
+- **GitHub Hosted Channels (Issues, Discussions, Private Advisories):** Submissions posted on GitHub are governed by GitHub's platform Terms of Service and are processed by GitHub and (for public/private repository Issues) by the automated workflows defined in `.github/workflows/`.
+- **Optional Cloud QA (`labs/lab_03_serverless_cognitive_qa/`):** When an adopter deploys `LAB-03` into **their own** Google Cloud project (`europe-west4`), test screenshots and payloads are processed inside that adopter's GCP project under the adopter's own Vertex AI / Cloud Run agreements.
+
+Nothing in this notice waives mandatory statutory rights or obligations (including GDPR / EU Regulation 2016/679 where applicable).

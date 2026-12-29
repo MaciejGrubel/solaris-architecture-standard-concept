@@ -1,0 +1,29 @@
+{
+  "schema": "SolarisLab02Manifest/2.1",
+  "version": "1.2.1",
+  "owner_name": "Helios Materials & Metrology Consortium (Synthetic)",
+  "profile_id": "helios_synthetic_reference_v121",
+  "zero_leak_verified": true,
+  "shared_items_count": 18,
+  "full_only_canaries_count": 4,
+  "total_items_count": 22,
+  "files_sha256": {
+    "CERTYFIKAT_CLOUD_RUN_EU_V121.json": "e3d5813b1750506354af1888318b37abb845e0f14e709d91fee6be306fa42c08",
+    "KARTA_LABORATORIUM.md": "2ba03825792fc9ddc2d12ed7c991ca9b17cba6ca6c03abc815ce92d2b4335314",
+    "Otworz_Plansze_LAB02.command": "8563b56ebc317efc8a53e1a48f21a14f21bd36055ebf1e4f74e0dff5c292e186",
+    "README.md": "0d576e8796fcb4df84fca54459080a6302857cd2c34b57f47b79a349a83a720b",
+    "app/board_engine.js": "033cee5c94412df63ce4b7d58ffaf4c82b9a651c2bd904b39d8459aab122a17c",
+    "app/index.html": "51c1a68a81901ec6ffdb38170dafa5b6e829c842e943f52ae9706a91f5deec5b",
+    "app/styles.css": "d3c4f61cefddd8f3eb6c01de64f0acfc5ae2eb0ab898a42712be26d4816701d7",
+    "app/voice_controller.js": "86691bebfbd5469c1ab3117152018f0d54e1c3a4f7bae379ed949845976f2496",
+    "dane/stan_planszy_lab02.json": "3ab773910197443b7700d33b3ae37868f12d67892d39294ec63fa96623ee5084",
+    "dokumentacja/OPRACOWANIE_AKADEMICKIE_LAB_02_TABLICA_STANDARD_BRANZOWY.md": "910da356f182f6de45f62d7e79bafe1b30a0dd607fea657bf588670f77a657bb",
+    "narzedzia/most_drawio_lab02.py": "78e203fc3f17f4ff3a1d35dad98fd06aca3ccd1bd17fed92fe8fa2469a697167",
+    "narzedzia/provision_isolated_instance.py": "d64b6eda5f47b2bec99c6737b98912179d1ee49bfaf4ef578349fb2921737ded",
+    "narzedzia/security_guard_lab02.py": "949d856ae4678518b28bda101dad6340f355a29b5a0c63d1825e99b904df5cf0",
+    "narzedzia/uruchom_plansze_lab02.py": "082941c9a0d7e74cffe62c4caabd53ce5e7943a6d7aa57d95f050077525e198f",
+    "narzedzia/zbuduj_stan_startowy.py": "bd856a84e73b862281047d72652e1f19bb9825883626f0128811f26c2773a2a8",
+    "profile_szablony/board_profile.json": "bbcdb4a9c239e0fe95b0bd978e4d3b423ae01bb60f29f6624940a22ef42eb3d0"
+  },
+  "file_count": 16
+}

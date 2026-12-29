@@ -1,0 +1,57 @@
+apiVersion: run.googleapis.com/v1
+kind: Job
+metadata:
+  name: solaris-qa-agent-eu
+  labels:
+    cloud.googleapis.com/location: europe-west4
+    app.kubernetes.io/part-of: solaris-laboratorium
+    solaris.lab/id: lab-03
+    solaris.execution/mode: cpu-only-scale-to-zero
+spec:
+  template:
+    metadata:
+      annotations:
+        run.googleapis.com/execution-environment: gen2
+    spec:
+      taskCount: 1
+      template:
+        spec:
+          serviceAccountName: <QA_SERVICE_ACCOUNT>
+          timeoutSeconds: 600
+          maxRetries: 0
+          containers:
+            - name: qa-agent
+              image: europe-west4-docker.pkg.dev/<EU_GCP_PROJECT_ID>/<ARTIFACT_REGISTRY_REPO>/solaris-qa-agent:v1
+              resources:
+                limits:
+                  cpu: "2"
+                  memory: 4Gi
+              env:
+                - name: QA_PROVIDER
+                  value: "vertex-eu"
+                - name: GOOGLE_CLOUD_PROJECT
+                  value: "<EU_GCP_PROJECT_ID>"
+                - name: GOOGLE_CLOUD_LOCATION
+                  value: "europe-west4"
+                - name: QA_VERTEX_MODEL
+                  value: "google/gemini-4-hydrogen"
+                - name: MIDSCENE_MODEL_FAMILY
+                  value: "gemini"
+                - name: VERTEX_EU_ZERO_RETENTION
+                  value: "1"
+                - name: ANONYMIZED_TELEMETRY
+                  value: "false"
+                - name: BROWSER_USE_CLOUD_SYNC
+                  value: "false"
+                - name: DO_NOT_TRACK
+                  value: "1"
+                - name: QA_LAYERS
+                  value: "L1,L2,L3"
+                - name: QA_SUITE_PATH
+                  value: "/app/scenariusze/suite_wzorzec_uniwersalny_webapp.json"
+                - name: QA_TARGET_URL
+                  value: "https://<TARGET_WEBAPP_HOST>"
+                - name: QA_GCS_REPORT_URI
+                  value: "gs://<EU_GCS_ARCHIVE_BUCKET>/qa-reports"
+                - name: QA_OUT_DIR
+                  value: "/tmp/solaris_qa_out"

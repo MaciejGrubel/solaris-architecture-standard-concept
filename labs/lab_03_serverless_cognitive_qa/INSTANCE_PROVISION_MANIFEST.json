@@ -1,0 +1,23 @@
+{
+  "schema": "QaTransplantManifest/2.1",
+  "mode": "cloud-run-job-vertex-eu",
+  "recipient": "open_standard_node",
+  "created_at": "2026-12-29T14:30:15Z",
+  "leak_scan_passed": true,
+  "leak_hits": 0,
+  "files_sha256": {
+    "Dockerfile": "ec8c94acb6ddc9301b4820999635697440c412c0d85df6a3687a776e6525b967",
+    ".dockerignore": "80a62f571ffe4d782d061d69ef589fa6d58b66f3352768697aa1c13b92e5e930",
+    ".gcloudignore": "80a62f571ffe4d782d061d69ef589fa6d58b66f3352768697aa1c13b92e5e930",
+    "cloud_ue/cloud_run_job_eu.yaml": "54c795fa583a4dc0c407ec4d5259f5ca398633c1c6699df6d1ebf38ed2b88da5",
+    "cloud_ue/wdroz_cloud_run_job_eu.sh": "b5ee60e7857764453f793c12916fa41ee3f82663d26d0a092bc9f5dd62546f04",
+    "cloud_ue/uruchom_test_kopii_w_cloud_run_eu.py": "772b04c75d9f7bce4f32cf11b5a2dffeef876cfcd9fece1e0b22d3d637dfdd8d",
+    "narzedzia/security_and_collision_guard.py": "448433f368ad4177ddbd5348665b8528afd6c1cfa794174cd10a5e53edd9a8f2",
+    "narzedzia/local_vlm_fast_proxy.py": "75496cbcb943a9d24cc75335a5da78d3c7277e6eccae423da03be2d8bc07e6e3",
+    "narzedzia/layer1_playwright_contract.py": "2abc7a265a46d6cfc5982bf06069142fa3657aa0977caed89a712a077aceb60e",
+    "narzedzia/layer2_midscene_visual.mjs": "d697fe2aa206578ad625ad685600021e109060a8d97ed836128d0b980a0c8206",
+    "narzedzia/layer3_browser_use_persona.py": "0e54f064177ef31ca02af2a566521b22eec65050eda53edfe64ec1cecd1108ea",
+    "narzedzia/solaris_qa_orchestrator.py": "4e2bdd8ab29675eaaeee16969bc56d109b616dd013a637624aed392184469cda",
+    "scenariusze/suite_wzorzec_uniwersalny_webapp.json": "002a967b7bed988383359ff2ad49059a833eed88a317aadc67e22d1922c968bd"
+  }
+}

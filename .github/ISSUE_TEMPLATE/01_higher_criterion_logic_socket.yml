@@ -1,0 +1,30 @@
+name: "Formal Logic Calibration Socket (HigherCriterionOpennessAxiom — T4* / T6)"
+description: "Submit a countermodel, refute single-origin premises (N=1), or propose a strictly stronger logical criterion (C_+)"
+title: "[LOGIC-SOCKET] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **System-Mediated Formal Logic Intake (`Track I / Track II: 0 EUR`, Zero 1-on-1 Interaction).**
+        The automated GitHub bot verifies repository baseline files (`HEAD`) and runs fenced `smt2` blocks inside a secret-free sandbox. Submission claims remain `UNEVALUATED_BY_BOT` pending human/logician review. **Note:** Treat all public Issue text as untrusted data.
+  - type: dropdown
+    id: target_theorem
+    attributes:
+      label: Target Proposition or Constitutional Axiom
+      options:
+        - "T1: KripkeKDNonCollapseAndAccountableOverride"
+        - "T2: StatutoryFloorAndPriorityInheritanceWithoutRbacLeak"
+        - "T3: BochenskiQuarantineAndTwoPersonSeparation"
+        - "T4*: LiveCoreMonotonicCalibration"
+        - "T5: HighStakesInstitutionalInstantiations (5A / 5B / 5C)"
+        - "T6: TemporalTrilemmaResolution_P9_P4_T4"
+        - "System-Wide Modal / Deontic / Temporal Consistency"
+    validations:
+      required: true
+  - type: textarea
+    id: formal_specification
+    attributes:
+      label: Formal Critique, Counterexample, or Stronger Criterion (C_+)
+      description: "Provide your logical formulation (fenced ```smt2 blocks are executed in a secret-free Z3 sandbox)."
+    validations:
+      required: true

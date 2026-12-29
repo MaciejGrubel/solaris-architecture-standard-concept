@@ -1,0 +1,79 @@
+{
+  "@context": [
+    "https://schema.org",
+    {
+      "jel": "https://www.aeaweb.org/econlit/jelCodes.php#",
+      "acm": "https://dl.acm.org/ccs#"
+    }
+  ],
+  "@type": [
+    "SoftwareSourceCode",
+    "ResearchProject"
+  ],
+  "schema_version": "solaris.project_metadata.v1.2.3",
+  "version": "1.2.3",
+  "name": "Solaris Architecture Standard: Graph-Based Scientific Collaboration, Dual-Solver Deontic Verification, and Specialist Competence Keys (P9->P1)",
+  "release_date": "2026-12-29",
+  "inLanguage": ["en", "pl", "zh-CN"],
+  "authorship_and_falsifiability": {
+    "principal_architect": "Maciej Grubel",
+    "institutional_vessel": "Itamar Research Group",
+    "single_origin_falsifiability_caveat": "Because the conceptual edifice derives from a single individual (N = 1 human origin), presumed authority must be actively suspended; all entries are submitted as falsifiable propositions open from above via T4* and T6.",
+    "disclosed_hitl_vs_system_only_interface": "Maciej Grubel is disclosed for Human-in-the-Loop accountability (T1/T3); external communication occurs via GitHub Issues/Discussions and local MCP (zero 1-on-1 correspondence)."
+  },
+  "formal_verification_artifact": {
+    "standalone_smtlib_v2_6": "proofs/solaris_axioms_v1_2.smt2",
+    "python_entrypoint": "proofs/solaris_z3_formal_verification.py",
+    "dual_solver_verifier": "scripts/verify_smt2_verdicts.py",
+    "requirements_file": "proofs/requirements-formal.txt",
+    "report_path": "proofs/VERIFICATION_REPORT.json",
+    "solvers_verified": ["Z3 5.5.0", "cvc5 1.5.0"],
+    "unknown_verdicts": 0,
+    "mutation_test": "17/17 whole-conjunction assertions killed by deletion AND negation in BOTH Z3 and cvc5; per-conjunct: 34/77 deletions and 17/77 negations unchanged (open L2 hardening task)",
+    "proposition_count": 5,
+    "obligation_count": 29,
+    "verified_sha256": "3453fd07bb93c135d24aab5e183669d44d6bdcca75f2517125d933337d55ccd9",
+    "propositions": [
+      "T1: KripkeKDNonCollapseAndAccountableOverride (6 obligations: 4 unsat + 2 sat)",
+      "T2: StatutoryFloorAndPriorityInheritanceWithoutRbacLeak (3 obligations: 2 unsat + 1 sat)",
+      "T3: BochenskiQuarantineAndTwoPersonSeparation (2 obligations: 1 unsat + 1 sat)",
+      "T4*+T6: UnifiedLiveCoreAndTemporalTrilemma (8 obligations: 6 unsat + 2 sat)",
+      "T5: HighStakesInstitutionalInstantiations 5A/5B/5C (10 obligations: 7 unsat + 3 sat)"
+    ]
+  },
+  "methodological_laboratories": [
+    {"id": "LAB-01", "class": "executable_stdlib", "path": "labs/lab_01_zero_view_autoinventory"},
+    {"id": "LAB-02", "class": "synthetic_reference_app", "path": "labs/lab_02_ephemeral_decision_board"},
+    {"id": "LAB-03", "class": "executable_harness", "path": "labs/lab_03_serverless_cognitive_qa"},
+    {"id": "LAB-04", "class": "executable_gate", "path": "labs/lab_04_production_pipeline_gate"},
+    {"id": "LAB-05", "class": "protocol_specification", "path": "labs/lab_05_non_spam_scientific_propagation"},
+    {"id": "LAB-06", "class": "synthetic_simulation", "path": "labs/lab_06_dual_track_5000_cohort_simulation"},
+    {"id": "LAB-07", "class": "methodological_audit_and_integrity_gate", "path": "labs/lab_07_cross_ecosystem_adversarial_audit"}
+  ],
+  "claim_registry": "research/CLAIMS.json",
+  "security_policy": "SECURITY.md",
+  "licensing": {
+    "spdx_expression": "Apache-2.0 AND CC-BY-SA-4.0",
+    "reuse_map": "REUSE.toml",
+    "full_texts": ["LICENSES/Apache-2.0.txt", "LICENSES/CC-BY-SA-4.0.txt"]
+  },
+  "custodian": {
+    "principal_architect": "Maciej Grubel",
+    "name": "Itamar Research Group",
+    "authorship_commitment_sha256": "9e0ac692874743c23ccacdc071893a66908d2d202793a66f23eb6ff30fe9a946"
+  },
+  "living_repository_a2a_gateway": {
+    "mcp_manifest": ".mcp.json",
+    "local_mcp_server": "mcp/solaris_mcp_query_server.py",
+    "agent_instructions": "AGENTS.md",
+    "claude_instructions": "CLAUDE.md",
+    "github_actions_intake_bot": ".github/workflows/a2a-mcp-and-z3-gate.yml",
+    "access_tracks": {
+      "track_1_machine_a2a": "0 EUR (24/7 Issues intake bot + isolated smt2 sandbox, Discussions, local MCP)",
+      "track_2_institutional_research_seminars": "0 EUR (Issue template 04_seminar_proposal.yml, 30-day review window)",
+      "track_3_deterrent_boundary": "100000 EUR / hour deterrent threshold (NOT an active commercial 1-on-1 offer)"
+    }
+  },
+  "codeRepository": "https://github.com/MaciejGrubel/solaris-architecture-standard-concept",
+  "url": "https://github.com/MaciejGrubel/solaris-architecture-standard-concept"
+}

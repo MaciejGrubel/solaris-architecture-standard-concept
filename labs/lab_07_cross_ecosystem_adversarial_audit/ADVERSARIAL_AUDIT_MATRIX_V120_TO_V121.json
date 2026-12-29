@@ -1,0 +1,397 @@
+{
+  "schema": "SolarisLab07AdversarialAuditMatrix/1.2.3",
+  "status_policy_t3": "Strict separation of executor claims from reviewer confirmation (no self-assigned CLOSED status): round3_reviewer_status records Claude Opus 5.6 Round 3 verdicts on d7fba25 (26/29 accepted, 0 failed); round4_executor_status records pre-publication v1.2.3 submissions awaiting confirmation on private sandbox.",
+  "audited_baseline_commit": "a39a32c",
+  "round2_audited_commit": "b8aa1d5",
+  "remediated_version": "1.2.3",
+  "reviewer": "Claude Opus 5.6 (private GitHub sandbox: Discussions #2/#3, Issues #4/#5/#6)",
+  "calibration_snapshot_b8aa1d5": {
+    "purpose": "Preserved off-repo for LAB-06D sensitivity calibration (contains known unpatched L2, S1, S2, S10 defects)",
+    "sha256": "3161c2058f5485cd47672ea3c6c2b63419baa8212ec972a486ec97f8bd9931f2"
+  },
+  "criteria": [
+    {
+      "id": "L1",
+      "blocker": true,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "proofs/solaris_axioms_v1_2.smt2",
+        "scripts/verify_smt2_verdicts.py"
+      ],
+      "verification": "Z3 29/29 + cvc5 29/29 (0 unknown, default flags)",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "L2",
+      "blocker": true,
+      "round2_reviewer_status": "FAILED",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "PARTIAL",
+      "files": [
+        "proofs/solaris_axioms_v1_2.smt2",
+        "scripts/verify_smt2_verdicts.py"
+      ],
+      "verification": "Whole-conjunction 17/17 kills confirmed; per-conjunct 34/77 deletions & 17/77 negations unchanged — disclosed verbatim in README.md, README.pl.md, CLAIMS.json, FORMAL_AXIOMATICS, llms*.txt, mcp",
+      "round4_executor_status": "SUBMITTED"
+    },
+    {
+      "id": "L3",
+      "blocker": true,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "proofs/solaris_axioms_v1_2.smt2"
+      ],
+      "verification": "DoneIdeal(a, w0) linked to actual Executed; B3 reflexivity collapses Executed",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "L4",
+      "blocker": true,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "proofs/solaris_axioms_v1_2.smt2"
+      ],
+      "verification": "Forbidden execution logging enforced across ALL actions (not only act_forbidden)",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "L5",
+      "blocker": false,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "proofs/solaris_axioms_v1_2.smt2",
+        "proofs/FORMAL_AXIOMATICS_AND_LOGICIAN_SOCKET.md"
+      ],
+      "verification": "Constructive StatuteForbids/AccordPermits conflict; bounded ranks 1..9 (no magic rank 10)",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "L6",
+      "blocker": false,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "proofs/solaris_axioms_v1_2.smt2"
+      ],
+      "verification": "HasCompetenceKey(Actor, Domain) restored; requires human proposer + distinct domain-matched human reviewer",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "L7",
+      "blocker": false,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "proofs/FORMAL_AXIOMATICS_AND_LOGICIAN_SOCKET.md",
+        "proofs/solaris_z3_formal_verification.py",
+        "research/CLAIMS.json"
+      ],
+      "verification": "T4* non-paralysis explicitly classified as construction property",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "L8",
+      "blocker": false,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "proofs/solaris_z3_formal_verification.py",
+        "proofs/VERIFICATION_REPORT.json"
+      ],
+      "verification": "Timestamp-free digest 3453fd07bb93c135d24aab5e183669d44d6bdcca75f2517125d933337d55ccd9",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "T46_DISC3",
+      "blocker": false,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "PARTIAL_3_OF_4",
+      "files": [
+        "proofs/solaris_axioms_v1_2.smt2"
+      ],
+      "verification": "3/4 met (witness C_bad sat, non-assumed revocation, a_base_forbidden bound) + epistemic liability split; late-revocation/unblocked-omission/late-alert-slack listed as open refutation questions in README & CLAIMS.json",
+      "round4_executor_status": "SUBMITTED"
+    },
+    {
+      "id": "M1",
+      "blocker": true,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "research/CLAIMS.json"
+      ],
+      "verification": "Every metric carries version, data file, and executable command",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "M2",
+      "blocker": true,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "research/CLAIMS.json",
+        "README.md",
+        "README.pl.md",
+        "llms.txt",
+        "llms-full.txt"
+      ],
+      "verification": "LAB-06 labeled synthetic_simulation everywhere",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "M3",
+      "blocker": true,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "labs/lab_06_dual_track_5000_cohort_simulation/simulation_protocol_and_prompts.json",
+        "labs/lab_06_dual_track_5000_cohort_simulation/paired_5000_sessions_and_16_agent_trials.json",
+        "labs/lab_06_dual_track_5000_cohort_simulation/verify_lab06_metrics.py"
+      ],
+      "verification": "Explicit recomputable_only tier, 46/224 resume explanation, surviving pilot+Track II-A prompts, Q1..Q5 quintiles, patience_turns check",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "M4",
+      "blocker": false,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "AGENTS.md"
+      ],
+      "verification": "Evaluator-steering removed",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "M5",
+      "blocker": false,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "labs/lab_04_production_pipeline_gate/solaris_app_pipeline_gate.py",
+        "labs/lab_02_ephemeral_decision_board/CERTYFIKAT_CLOUD_RUN_EU_V121.json",
+        "docs/INSTITUTIONAL_ECONOMICS_AND_SOCIAL_SCIENCE_EN.md",
+        "docs/EXECUTIVE_AND_PRACTITIONER_OVERVIEW_EN_PL.md"
+      ],
+      "verification": "LAB-04 reports executed (4/4) and skipped (2) separately; anonymized Cloud Run EU cert included; prose overclaims softened",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "M6",
+      "blocker": false,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "research/CLAIMS.json"
+      ],
+      "verification": "Model-adequacy falsification criteria",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "P1",
+      "blocker": true,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "LICENSE",
+        "LICENSES/",
+        "REUSE.toml"
+      ],
+      "verification": "reuse lint 92/92 confirmed in R2",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "P2",
+      "blocker": false,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "LICENSE"
+      ],
+      "verification": "Additional Permission + Data Custody Scope",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "P3",
+      "blocker": false,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "docs/",
+        "proofs/solaris_axioms_v1_2.smt2"
+      ],
+      "verification": "eIDAS QES vs QSeal + QTimestamp",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "P4",
+      "blocker": true,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "DEFERRED_TO_CLEAN_PUBLIC_REPO",
+      "files": [
+        "SECURITY.md"
+      ],
+      "verification": "SECURITY.md updated to solaris-architecture-standard-concept; Private Vulnerability Reporting enabled immediately upon new public repo creation",
+      "round4_executor_status": "SUBMITTED"
+    },
+    {
+      "id": "P5",
+      "blocker": false,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "GOVERNANCE.md",
+        ".github/ISSUE_TEMPLATE/04_seminar_proposal.yml"
+      ],
+      "verification": "Track II entry + Track III deterrent-only wording",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "S1",
+      "blocker": true,
+      "round2_reviewer_status": "FAILED",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        ".github/workflows/a2a-mcp-and-z3-gate.yml",
+        "scripts/test_a2a_and_mcp_gates.py"
+      ],
+      "verification": "Workflow uploads and posts FAIL receipt BEFORE exiting red; covered by real subprocess & YAML order tests",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "S2",
+      "blocker": true,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "labs/lab_03_serverless_cognitive_qa/cloud_ue/uruchom_test_kopii_w_cloud_run_eu.py"
+      ],
+      "verification": "Round 3 ACCEPTED; v1.2.3 further tightens canary allowlist to exact 13 paths (8-location --self-test PASS)",
+      "round4_executor_status": "SUBMITTED"
+    },
+    {
+      "id": "S3",
+      "blocker": true,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "labs/lab_03_serverless_cognitive_qa/narzedzia/solaris_qa_orchestrator.py"
+      ],
+      "verification": "Fail-closed EU region; vertex_eu_zero_retention_source labeled as operator env declaration",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "S4",
+      "blocker": false,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        ".github/workflows/*.yml",
+        "proofs/requirements-formal.txt"
+      ],
+      "verification": "Pinned SHAs + --require-hashes",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "S5",
+      "blocker": false,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "mcp/solaris_mcp_query_server.py"
+      ],
+      "verification": "Strict JSON-RPC 2.0 codes + digest check",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "S6",
+      "blocker": false,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "labs/lab_01_zero_view_autoinventory/agent_landing_autoinventory.py"
+      ],
+      "verification": "Added .docx <w:p> run concatenation + --self-test for split keys",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "S7",
+      "blocker": true,
+      "round2_reviewer_status": "OPEN",
+      "round3_executor_status": "DEFERRED_TO_CLEAN_PUBLIC_REPO",
+      "round3_reviewer_status": "DEFERRED_TO_CLEAN_PUBLIC_REPO",
+      "files": [
+        "RELEASE_MANIFEST_SHA256.json"
+      ],
+      "verification": "Private sandbox retains historical server object store; clean public release will use fresh repo MaciejGrubel/solaris-architecture-standard-concept with 1 root commit",
+      "round4_executor_status": "DEFERRED_TO_CLEAN_PUBLIC_REPO"
+    },
+    {
+      "id": "S8",
+      "blocker": true,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "scripts/a2a_issue_ambassador.py"
+      ],
+      "verification": "Separates Repository Baseline Self-Check from UNEVALUATED_BY_BOT",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "S9",
+      "blocker": false,
+      "round2_reviewer_status": "CONFIRMED",
+      "round3_executor_status": "MAINTAINED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "scripts/a2a_issue_ambassador.py"
+      ],
+      "verification": "Prefix-first classifier",
+      "round4_executor_status": "MAINTAINED"
+    },
+    {
+      "id": "S10",
+      "blocker": false,
+      "round2_reviewer_status": "PARTIAL",
+      "round3_executor_status": "SUBMITTED",
+      "round3_reviewer_status": "ACCEPTED",
+      "files": [
+        "scripts/a2a_issue_ambassador.py",
+        "scripts/test_a2a_and_mcp_gates.py"
+      ],
+      "verification": "Round 3 ACCEPTED; v1.2.3 adds TIMEOUT_3S detection on exit=0 + 12s total cap",
+      "round4_executor_status": "SUBMITTED"
+    }
+  ],
+  "round3_audited_commit": "d7fba25"
+}

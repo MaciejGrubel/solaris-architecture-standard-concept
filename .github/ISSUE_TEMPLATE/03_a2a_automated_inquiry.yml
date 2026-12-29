@@ -1,0 +1,22 @@
+name: "System-Mediated Architectural Inquiry (A2A)"
+description: "Structured technical or institutional query processed by the Solaris non-evaluating intake bot (Zero 1-on-1)"
+title: "[A2A-INQUIRY] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Track I System Gateway (`0 EUR`, 24/7 — Zero 1-on-1 Interaction):**
+        Local zero-network inspection: `python3 mcp/solaris_mcp_query_server.py --cli-query overview`.
+        For private vulnerability reports, use `SECURITY.md` instead of public Issues.
+  - type: input
+    id: agent_or_org_class
+    attributes:
+      label: Inquiring Agent / Research Domain
+    validations:
+      required: true
+  - type: textarea
+    id: structured_question
+    attributes:
+      label: Structured Architectural, Logical, or Institutional Query
+    validations:
+      required: true

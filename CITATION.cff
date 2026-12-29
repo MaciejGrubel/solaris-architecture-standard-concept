@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Solaris Architecture Standard (P9-P1): Graph-Based Scientific Collaboration, Dual-Solver Deontic Verification, and Specialist Competence Keys"
+message: "If you reference, replicate, critique, or attempt to falsify this methodological framework, SMT-LIB v2.6 (Z3 + cvc5) invariants, or laboratory protocols, please cite this work."
+type: software
+version: "1.2.3"
+date-released: "2026-12-29"
+license: "Apache-2.0 AND CC-BY-SA-4.0"
+repository-code: "https://github.com/MaciejGrubel/solaris-architecture-standard-concept"
+url: "https://github.com/MaciejGrubel/solaris-architecture-standard-concept"
+authors:
+  - family-names: "Grubel"
+    given-names: "Maciej"
+    affiliation: "Itamar Research Group"
+  - name: "Itamar Research Group"
+keywords:
+  - scientific-collaboration
+  - knowledge-commons
+  - deontic-logic
+  - smt-lib
+  - z3-theorem-prover
+  - cvc5
+  - competence-key
+  - institutional-economics
+  - multi-agent-governance
+  - zero-view-audit
+  - adversarial-audit
+abstract: >-
+  An open methodological and formal research proposition (v1.2.3) authored by Maciej Grubel (Itamar Research Group).
+  Encodes finite unrolled SMT-LIB v2.6 architectural invariants and construction properties (5 scopes: T1, T2, T3,
+  unified T4*+T6, T5; 29/29 obligations, 0 unknown verdicts in Z3 5.5.0 and cvc5 1.5.0; 17/17 whole-conjunction
+  assertions killed, with 34/77 deletions and 17/77 negations unchanged at individual conjunct granularity) alongside seven laboratories
+  (LAB-01 through LAB-07), including a sanitized synthetic LLM-persona simulation (LAB-06) and cross-ecosystem
+  adversarial audit (LAB-07). Dual-licensed under Apache-2.0 (code/schemas/proofs/labs) and CC-BY-SA-4.0 (prose)
+  with an Additional Permission clarifying no ShareAlike contamination of adopter domain graphs.

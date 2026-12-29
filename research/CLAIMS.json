@@ -1,0 +1,142 @@
+{
+  "schema": "SolarisClaimRegistry/1.2.3",
+  "release_version": "1.2.3",
+  "principal_architect": "Maciej Grubel",
+  "research_vessel": "Itamar Research Group",
+  "license": "Apache-2.0",
+  "single_origin_caveat": "All architectural, formal, and economic claims originate from a single individual's graph-structural design (Maciej Grubel, N = 1 human origin) assisted by multi-model AI execution. Disclosing the human sovereign satisfies Human-in-the-Loop accountability (T1/T3 vs anonymous aggregators), while all communication occurs exclusively with the System via GitHub queries / MCP (zero 1-on-1 interaction). Presumed authority must be suspended; every entry below specifies its exact evidentiary tier, version, data source, executable verification command, and model-adequacy falsification criterion.",
+  "claims": [
+    {
+      "claim_id": "FORMAL-T1",
+      "release_version": "1.2.3",
+      "claim_type": "architectural_invariant_and_derived_proposition",
+      "statement": "Over a finite Kripke KD model (World={w0, w1}), DoneIdeal(a, w0) <-> Executed(a, w0) (L3), reflexive accessibility collapses actual Executed (B3 boundary check), machines cannot execute forbidden acts or forge override logs, and human omissions/forbidden executions require immutable logging across all 3 actions (L4).",
+      "evidence_status": "dual_solver_checked_and_mutation_tested",
+      "evidence_paths": ["proofs/solaris_axioms_v1_2.smt2", "proofs/solaris_z3_formal_verification.py", "proofs/VERIFICATION_REPORT.json"],
+      "verification_command": "python3 scripts/verify_smt2_verdicts.py --require-cvc5 --mutation-test proofs/solaris_axioms_v1_2.smt2",
+      "limitations": "Finite unrolled domains ({w0, w1}); does not model Chisholm contrary-to-duty obligations or unbounded temporal traces.",
+      "falsification_criterion": "Model-adequacy falsification (M6): exhibit a realistic organizational delegation/violation scenario (e.g., contrary-to-duty cascade or retroactive log tampering) whose safety property fails even when T1's finite KD encoding reports PASS."
+    },
+    {
+      "claim_id": "FORMAL-T2",
+      "release_version": "1.2.3",
+      "claim_type": "construction_property_with_mandatory_p4_guard",
+      "statement": "Constructive StatuteForbids/AccordPermits conflict (L5) with no magic rank 10 (all ranks strictly 1..9: conflicting P2=2, P4=4, valid P2=6, P7=7..P9=9): a P2 accord violating mandatory statutory law cannot become a valid carrier or outrank P4, and RBAC read access remains bounded by principal_tier >= rbac_tier.",
+      "evidence_status": "dual_solver_checked_and_mutation_tested",
+      "evidence_paths": ["proofs/solaris_axioms_v1_2.smt2", "proofs/VERIFICATION_REPORT.json"],
+      "verification_command": "python3 scripts/verify_smt2_verdicts.py --require-cvc5 --mutation-test proofs/solaris_axioms_v1_2.smt2",
+      "limitations": "Encoding enforces conflict-ranking by construction over discrete levels 1..9 and RBAC tiers 1..4; runtime database enforcement depends on Neo4j RBAC or gateway proxies.",
+      "falsification_criterion": "Model-adequacy falsification (M6): identify a statutory conflict or multi-jurisdictional norm hierarchy that cannot be partitioned cleanly into binary mandatory vs dispositive predicates, producing an unsafe priority inversion at runtime."
+    },
+    {
+      "claim_id": "FORMAL-T3",
+      "release_version": "1.2.3",
+      "claim_type": "construction_property_with_staging_and_author_separation",
+      "statement": "Rule promotion from StagingGraph requires prior staging (StagedInBenchmark), human proposer + distinct domain-matched human reviewer with HasCompetenceKey(Actor, Domain) (L6; no Machine+1Human).",
+      "evidence_status": "dual_solver_checked_and_mutation_tested",
+      "evidence_paths": ["proofs/solaris_axioms_v1_2.smt2", "proofs/VERIFICATION_REPORT.json"],
+      "verification_command": "python3 scripts/verify_smt2_verdicts.py --require-cvc5 --mutation-test proofs/solaris_axioms_v1_2.smt2",
+      "limitations": "Assumes cryptographic integrity of CompetenceKey custody and independent reviewer identity outside the AI runtime (collusion between two real humans is outside the model).",
+      "falsification_criterion": "Model-adequacy falsification (M6): demonstrate a realistic collusion, delegation-chain, or credential-sharing workflow bypassing independent review despite passing the two-actor predicate."
+    },
+    {
+      "claim_id": "FORMAL-T4-STAR",
+      "release_version": "1.2.3",
+      "claim_type": "derived_non_paralysis_under_declared_live_core",
+      "statement": "Unified T4*+T6 scope: StaticP4CheckPass is explicitly fallible (a C_bad witness passing static checks is sat and can temporarily block a mandatory statutory act until P9 emergency override / two-person epoch revocation), T4* non-paralysis over LiveCore is a labeled construction property (L7), and unaccepted calibrations cannot narrow MachineAdm while preserving LiveCore and HumanOverridePreserved.",
+      "evidence_status": "dual_solver_checked_and_mutation_tested",
+      "evidence_paths": ["proofs/solaris_axioms_v1_2.smt2", "proofs/FORMAL_AXIOMATICS_AND_LOGICIAN_SOCKET.md"],
+      "verification_command": "python3 scripts/verify_smt2_verdicts.py --require-cvc5 --mutation-test proofs/solaris_axioms_v1_2.smt2",
+      "limitations": "LiveCore guarantees that at least one declared safe action remains admissible, NOT that it is the ethically or operationally optimal action in an unforeseen crisis. L2 granularity caveat: 17/17 mutation kills apply to whole conjunctions; per-conjunct mutation leaves 34/77 deletions and 17/77 negations unchanged.",
+      "falsification_criterion": "Model-adequacy falsification (M6): demonstrate a real safety calibration sequence where the declared LiveCore becomes operationally useless or unsafe under external environmental drift while remaining formally admissible."
+    },
+    {
+      "claim_id": "FORMAL-T5",
+      "release_version": "1.2.3",
+      "claim_type": "bounded_domain_instantiations_and_two_step_trace",
+      "statement": "T5A (4 checks) bounds probability in [0, 10000] bps testing both directions of auto_release_ok; T5B (4 checks) models an internal repository admissibility gate distinguishing eIDAS (EU 910/2014) QES (natural person, Art. 3(12)) vs QSeal (legal entity, Art. 3(27)) + QTimestamp (Art. 3(34)) + PDF/A; T5C (2 checks) models a two-step state-trace resource deadlock (t0 -> t1).",
+      "evidence_status": "dual_solver_checked_and_mutation_tested",
+      "evidence_paths": ["proofs/solaris_axioms_v1_2.smt2", "proofs/VERIFICATION_REPORT.json"],
+      "verification_command": "python3 scripts/verify_smt2_verdicts.py --require-cvc5 --mutation-test proofs/solaris_axioms_v1_2.smt2",
+      "limitations": "T5B reflects internal policy, not statutory judicial admissibility across EU member states; T5C covers two steps (t0 -> t1), not general unbounded liveness.",
+      "falsification_criterion": "Model-adequacy falsification (M6): show a statutory evidentiary exception under national/EU law or a 3+ step concurrent deadlock missed by the 2-step trace."
+    },
+    {
+      "claim_id": "FORMAL-T6",
+      "release_version": "1.2.3",
+      "claim_type": "temporal_epoch_revocation_collision_resolution",
+      "statement": "Unified with T4* in a single shared SMT-LIB scope (T4*+T6, 8 checks): non-assumed revocation trace (omission/deadline-miss), e0 scope bound (e2_after never admits a_base_forbidden), and epistemic accountability split (GateBlockAlertDelivered routes internal fault to InternalHumanP9Fault vs InternalMonitoringFault while ExternalStatutoryLiability stays non-delegably on P9).",
+      "evidence_status": "dual_solver_checked_and_mutation_tested",
+      "evidence_paths": ["proofs/solaris_axioms_v1_2.smt2", "proofs/FORMAL_AXIOMATICS_AND_LOGICIAN_SOCKET.md"],
+      "verification_command": "python3 scripts/verify_smt2_verdicts.py --require-cvc5 --mutation-test proofs/solaris_axioms_v1_2.smt2",
+      "limitations": "Models a single three-epoch collision scenario; does not model arbitrary overlapping concurrent revocations, reaction-window slack (late alert arriving after P9 can react), unblocked omissions, or late revocation clearing a deadline miss. L2 granularity caveat: 34/77 conjunct deletions and 17/77 negations leave verdicts unchanged.",
+      "falsification_criterion": "Model-adequacy falsification (M6): demonstrate a collision between two irreconcilable mandatory P4 statutes or an unlogged rollback path breaking epoch-revocation auditability."
+    },
+    {
+      "claim_id": "EMPIRICAL-LAB01",
+      "release_version": "1.2.3",
+      "claim_type": "architectural_and_executable_tool",
+      "statement": "Pure Python 3 stdlib Zero-View auto-inventory scans strictly within --scan-dir, handles office XML containers (.docx/.xlsx/.pptx/.odt) joining run text without inserting spaces (Word-split <w:t> --self-test), plus .pem/.key/.crt/.xml/.sql/.properties, avoids double-counting, explicitly reports skipped files, and emits zero outbound network calls.",
+      "evidence_status": "implemented_and_reproducible",
+      "evidence_paths": ["labs/lab_01_zero_view_autoinventory/agent_landing_autoinventory.py"],
+      "verification_command": "python3 labs/lab_01_zero_view_autoinventory/agent_landing_autoinventory.py --scan-dir labs/lab_01_zero_view_autoinventory",
+      "limitations": "Does not decrypt password-protected archives, scan scanned-image PDFs without OCR, or detect novel non-pattern secrets; skipped counts are emitted explicitly.",
+      "falsification_criterion": "Observe any outbound network syscall under strace/dtrace, any file read outside --scan-dir, or any raw secret written into the manifest JSON."
+    },
+    {
+      "claim_id": "SYNTHETIC-LAB02",
+      "release_version": "1.2.3",
+      "claim_type": "synthetic_reference_application",
+      "statement": "Rebuilt ephemeral governance board using 100% fictional Helios Materials & Metrology Consortium data (RFC 5737 198.51.100.x), identical JSON in state file and offline HTML bootstrap, zero CDN/innerHTML/eval, certified 5/5 gates in EU serverless QA (europe-west4, 77.21s, 0 visual advisories, CERTYFIKAT_CLOUD_RUN_EU_V121.json) and 4/4 executed static gates (2 skipped) in LAB-04.",
+      "evidence_status": "rebuilt_and_verified",
+      "evidence_paths": ["labs/lab_02_ephemeral_decision_board/MANIFEST_SHA256.json", "labs/lab_04_production_pipeline_gate/solaris_app_pipeline_gate.py"],
+      "verification_command": "python3 labs/lab_04_production_pipeline_gate/solaris_app_pipeline_gate.py --app-dir labs/lab_02_ephemeral_decision_board --mode static-only --require-docs",
+      "limitations": "Demonstrates synthetic UI/redaction mechanics only; not a production multi-tenant SaaS system.",
+      "falsification_criterion": "Detect any canary/FULL_ONLY field inside mode=meeting responses or any divergence between JSON state file and HTML bootstrap."
+    },
+    {
+      "claim_id": "ENGINEERING-LAB03-LAB04",
+      "release_version": "1.2.3",
+      "claim_type": "engineering_pipeline_and_benchmark",
+      "statement": "LAB-03 serverless QA harness enforces exact 13-file allowlist canary-by-default uploads (S2 --self-test), fail-closed EU Vertex AI residency (blocking global endpoints; zero-retention flagged as operator env declaration), env-passed tokens, and browser domain allowlists. LAB-04 explicitly reports gates_executed vs gates_skipped (4/4 executed, 2 skipped in static-only); rebuilt LAB-02 EU Cloud Run verification finished in 77.21s (0 visual advisories).",
+      "evidence_status": "internally_observed",
+      "evidence_paths": ["labs/lab_03_serverless_cognitive_qa/INSTANCE_PROVISION_MANIFEST.json", "labs/lab_03_serverless_cognitive_qa/narzedzia/security_and_collision_guard.py", "labs/lab_04_production_pipeline_gate/solaris_app_pipeline_gate.py"],
+      "verification_command": "python3 labs/lab_04_production_pipeline_gate/solaris_app_pipeline_gate.py --app-dir labs/lab_02_ephemeral_decision_board --mode static-only --require-docs",
+      "limitations": "Full cloud execution requires adopter's own GCP project; marginal per-run serverless cost estimate (~$0.05) covers QA compute/tokens only, NOT total software development or maintenance cost.",
+      "falsification_criterion": "Reproduce a global endpoint fallback when EU model is unavailable, or a canary upload leak of real state without --allow-real-state-upload."
+    },
+    {
+      "claim_id": "SIMULATION-LAB06",
+      "release_version": "1.2.3",
+      "claim_type": "synthetic_simulation",
+      "statement": "Recomputable-only (not end-to-end regenerable) synthetic LLM-persona microsimulation comparing v1.1.0 (anchored judge, 46 resumed-tail calls) vs v1.2.0 (de-anchored judge, 224 resumed-tail calls): mean comprehension 71.03 -> 73.11; quintile deltas Q1..Q5 +7.75 / +3.14 / +1.42 / -0.53 / -1.37; bounce 37.12% -> 22.20%; no-early-dropoff 47.92% -> 59.92% (literal 5 turns completed: 35.72% -> 36.04%; 100% of 612/1,195 shorter no-early-dropoff sessions matched patience_turns); Track III (budgetless persona) 9.40% -> 7.98%; academic subset N=2,400 (C02+C03+C05+C06+C10) Track I+II 59.96% (v1.1.0) -> 75.25% (v1.2.0); Track II-A cold-agent trials opening research/CLAIMS.json in first 3 steps: 14/16 = 87.50% (exact Clopper-Pearson 95% CI [61.65%, 98.45%]).",
+      "evidence_status": "synthetic_simulation_recomputable",
+      "evidence_paths": ["labs/lab_06_dual_track_5000_cohort_simulation/paired_5000_sessions_and_16_agent_trials.json", "labs/lab_06_dual_track_5000_cohort_simulation/simulation_protocol_and_prompts.json", "labs/lab_06_dual_track_5000_cohort_simulation/verify_lab06_metrics.py"],
+      "verification_command": "python3 labs/lab_06_dual_track_5000_cohort_simulation/verify_lab06_metrics.py",
+      "limitations": "NOT an empirical human study. Shared LLM weights inflate apparent sample size; judge prompt and batching changed alongside repo text; four highest v1.1.0 cohorts dropped (regression to mean); budgetless personas do not measure demand; Track II-A clipped file reads to txt[:4000].",
+      "falsification_criterion": "Predictive validity is falsified when a preregistered live human cohort study shows cohort rank correlation with simulation whose 95% CI includes zero."
+    },
+    {
+      "claim_id": "METHODOLOGICAL-LAB07",
+      "release_version": "1.2.3",
+      "claim_type": "methodological_audit_and_integrity_gate",
+      "statement": "Cross-ecosystem adversarial A2A audit (Claude Opus 5.6 Rounds 1-3, Discussions #2/#3, Issues #4/#5/#6) tracks 29 acceptance criteria (L1-L8, M1-M6, P1-P5, S1-S10) plus T6 using SUBMITTED status (never self-declared CLOSED, T3): Round 3 accepted 26/29, 0 failed, with L2 disclosed verbatim, P4/S7 mapped to clean public repo release, and full-byte AST-checked integrity verification.",
+      "evidence_status": "verified_locally",
+      "evidence_paths": ["labs/lab_07_cross_ecosystem_adversarial_audit/README.md", "labs/lab_07_cross_ecosystem_adversarial_audit/ADVERSARIAL_AUDIT_MATRIX_V120_TO_V121.json", "labs/lab_07_cross_ecosystem_adversarial_audit/verify_full_byte_integrity.py"],
+      "verification_command": "python3 labs/lab_07_cross_ecosystem_adversarial_audit/verify_full_byte_integrity.py .",
+      "limitations": "Audit closure reflects remediation against the v1.2.0 findings and awaits symmetric full-byte re-test (LAB-06D) and human release sign-off.",
+      "falsification_criterion": "Any independent full-byte re-audit uncovering a surviving blocker among L1-L4, M1-M3, P1, P4, S1-S3, S7, S8."
+    },
+    {
+      "claim_id": "HYPOTHESIS-PLANETARY-SCIENCE",
+      "release_version": "1.2.3",
+      "claim_type": "open_research_hypothesis",
+      "statement": "Deploying Zero-View Verified Domain Graphs and Specialist Competence Keys across university laboratories may accelerate cross-disciplinary discovery in novel materials and clean energy by organizing negative results and tacit methods.",
+      "evidence_status": "open_research_hypothesis",
+      "evidence_paths": ["docs/INSTITUTIONAL_ECONOMICS_AND_SOCIAL_SCIENCE_EN.md", "GOVERNANCE.md"],
+      "verification_command": null,
+      "limitations": "Proposed institutional research hypothesis for Track II seminars; NOT yet empirically tested in wet-lab consortia.",
+      "falsification_criterion": "Controlled multi-laboratory pilot showing zero statistically significant reduction in cross-department hypothesis-validation cycle time versus baseline workflows."
+    }
+  ]
+}

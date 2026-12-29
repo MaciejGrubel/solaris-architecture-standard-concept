@@ -1,0 +1,41 @@
+# Solaris Architecture Standard (P9 -> P1) — Full Machine-Readable Synthesis (`llms-full.txt`)
+
+Version: 1.2.3 | Release Date: 2026-12-30
+Principal Architect & Personal Author: Maciej Grubel (Itamar Research Group)
+Authorship Priority Commitment SHA-256: 9e0ac692874743c23ccacdc071893a66908d2d202793a66f23eb6ff30fe9a946
+Licenses: Apache-2.0 AND CC-BY-SA-4.0 (mapped in REUSE.toml; full texts in LICENSES/)
+Standalone Formal Axioms (SMT-LIB v2.6): proofs/solaris_axioms_v1_2.smt2 (29 obligations, 5 scopes with unified T4*+T6, Z3 5.5.0 + cvc5 1.5.0, 0 unknown; 17/17 whole-conjunction assertions killed, while per-conjunct mutation leaves 34/77 deletions and 17/77 negations unchanged — open L2 task)
+Deterministic Verification Digest SHA-256: 3453fd07bb93c135d24aab5e183669d44d6bdcca75f2517125d933337d55ccd9
+Security Policy: SECURITY.md (GitHub Private Vulnerability Reporting)
+
+---
+
+## PART 1: NINE ONTOLOGICAL SCALE LEVELS (P1 -> P9)
+
+- P1 (IndividualExecution): Operational act and human-in-the-loop action.
+- P2 (OrganizationProcess): Firm workflows, contracts, and private subgraphs.
+- P3 (SegmentedAgentPipeline): Multi-model orchestration with prohibition of machine self-certification.
+- P4 (LawAndCryptography): Mandatory statutory law (ius cogens), GDPR, EU AI Act, and eIDAS (QES Art. 3(12) for natural persons, QSeal Art. 3(27) for legal entities, QTimestamp Art. 3(34)).
+- P5 (FederatedCommons): Shared structural standards without leaking private P1-P2 data.
+- P6 (VerifiedDomainGraph): Living causal domain ontology separated from StagingGraph.
+- P7 (NormativeEthicsCanon): Deontic ethical constraints protecting human dignity.
+- P8 (AxiomRoot): Teleological invariants and falsifiability boundaries.
+- P9 (OpenHorizonSovereignWill): Sovereign human free will and openness to higher-order calibration (T4*, T6).
+
+## PART 2: FIVE DUAL-SOLVER CHECKED SCOPES (T1, T2, T3, Unified T4*+T6, T5 — 29 Obligations)
+
+1. T1 (KripkeKDNonCollapseAndAccountableOverride, 6 checks: 4 unsat + 2 sat): Finite Kripke KD worlds (w0, w1); DoneIdeal(a, w0) <-> Executed(...); reflexive B3 collapses actual Executed; human omissions and forbidden acts immutably logged across all 3 actions.
+2. T2 (StatutoryFloorAndPriorityInheritanceWithoutRbacLeak, 3 checks: 2 unsat + 1 sat): Constructive StatuteForbids/AccordPermits conflict; all ranks strictly 1..9 (no magic rank 10); RBAC tier bounds remain invariant.
+3. T3 (BochenskiQuarantineAndTwoPersonSeparation, 2 checks: 1 unsat + 1 sat): StagedInBenchmark + human proposer + distinct domain-matched human reviewer with HasCompetenceKey(Actor, Domain) (no Machine+1Human).
+4. T4*+T6 (UnifiedLiveCoreAndTemporalTrilemma, 8 checks: 6 unsat + 2 sat): Single shared scope; fallible StaticP4CheckPass (C_bad witness sat); T4* non-paralysis labeled construction property; unaccepted calibration cannot narrow MachineAdm; non-assumed revocation trace; e0 scope bound; epistemic accountability split (GateBlockAlertDelivered -> internal fault vs non-delegable external P9 liability).
+5. T5 (HighStakesInstitutionalInstantiations, 10 checks: 7 unsat + 3 sat): 5A probability bounds [0, 10000] bps testing both directions of auto_release_ok; 5B internal eIDAS gate (QES vs QSeal + QTimestamp + PDF/A); 5C two-step temporal deadlock trace (t0 -> t1).
+
+## PART 3: SEVEN LABORATORIES (LAB-01 .. LAB-07)
+
+- LAB-01 (executable_stdlib): Scoped local scanner (--scan-dir), office XML/.pem/.key, split-<w:t> self-test, double-count fixed, skipped files reported.
+- LAB-02 (synthetic_reference_app): Rebuilt fictional Helios Materials & Metrology Consortium board (RFC 5737 198.51.100.x), 5/5 EU Cloud Run (77.21 s, 0 advisories, CERTYFIKAT_CLOUD_RUN_EU_V121.json).
+- LAB-03 (executable_harness): Exact 13-file allowlist canary-by-default EU serverless QA (S2 --self-test), fail-closed EU Vertex AI residency, env-passed token, browser domain allowlist.
+- LAB-04 (executable_gate): Standalone G0..G5 gate reporting gates_executed vs gates_skipped (4/4 executed, 2 skipped in static-only on rebuilt LAB-02).
+- LAB-05 (protocol_specification): Non-spam metadata protocol spec (propagation not yet empirically measured).
+- LAB-06 (synthetic_simulation): LLM-persona simulation (NOT empirical human study): v1.1.0 (71.03 mean [anchored judge], 37.12% bounce, 47.92% no-early-drop, 35.72% 5-turns, 9.40% Track III) vs v1.2.0 (73.11 mean [de-anchored judge / changed judge prompt], 22.20% bounce, 59.92% no-early-drop, 36.04% 5-turns, 7.98% Track III); academic subset N=2,400 (C02+C03+C05+C06+C10); Track II-A 14/16 (87.50%, 95% CI [61.65%, 98.45%]) opened research/CLAIMS.json in first 3 steps. Recomputed by verify_lab06_metrics.py.
+- LAB-07 (methodological_audit_and_integrity_gate): Cross-ecosystem adversarial audit (Claude Opus 5.6, 29 criteria L1-L8/M1-M6/P1-P5/S1-S10 + T6), txt[:4000] post-mortem, and full-byte AST verifier verify_full_byte_integrity.py.

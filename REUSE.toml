@@ -1,0 +1,53 @@
+version = 1
+SPDX-PackageName = "Solaris Architecture Standard"
+SPDX-PackageSupplier = "Maciej Grubel (Itamar Research Group)"
+SPDX-PackageDownloadLocation = "https://github.com/MaciejGrubel/solaris-architecture-standard-concept"
+
+# Code, schemas, formal proofs, workflows, JSON/YAML/TOML/CFF configs, labs, and web assets
+[[annotations]]
+path = [
+    "*.json",
+    "*.cff",
+    "*.toml",
+    ".gitignore",
+    ".mcp.json",
+    ".zenodo.json",
+    ".github/**",
+    "mcp/**",
+    "proofs/*.smt2",
+    "proofs/*.py",
+    "proofs/*.json",
+    "proofs/*.txt",
+    "research/**",
+    "schema/**",
+    "scripts/**",
+    "labs/**",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Maciej Grubel (Itamar Research Group)"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Narrative documentation, governance, and prose guides
+[[annotations]]
+path = [
+    "README.md",
+    "README.pl.md",
+    "GOVERNANCE.md",
+    "SECURITY.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "llms.txt",
+    "llms-full.txt",
+    "docs/**",
+    "proofs/*.md",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Maciej Grubel (Itamar Research Group)"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Canonical license texts
+[[annotations]]
+path = "LICENSES/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Upstream License Stewards"
+SPDX-License-Identifier = "Apache-2.0 OR CC-BY-SA-4.0"

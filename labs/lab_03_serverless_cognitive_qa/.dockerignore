@@ -1,0 +1,12 @@
+raporty_weryfikacyjne/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.DS_Store
+.venv/
+node_modules/
+.env
+.env.*
+*.pem
+*.key

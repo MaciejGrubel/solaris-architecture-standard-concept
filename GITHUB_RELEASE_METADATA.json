@@ -1,0 +1,27 @@
+{
+  "recommended_repo_slug": "solaris-architecture-standard-concept",
+  "version": "1.2.3",
+  "license": "Apache-2.0 AND CC-BY-SA-4.0",
+  "principal_architect": "Maciej Grubel",
+  "research_vessel": "Itamar Research Group",
+  "github_short_description": "Open P9->P1 institutional & deontic graph standard (v1.2.3): SMT-LIB v2.6 (Z3+cvc5, 29/29, 17/17 del+neg conjuncts disclosed), Zero-View hygiene, synthetic LAB-02/06 & audit LAB-07.",
+  "github_topics": [
+    "institutional-economics",
+    "knowledge-commons",
+    "deontic-logic",
+    "smt-lib",
+    "z3-solver",
+    "cvc5",
+    "mutation-testing",
+    "formal-verification",
+    "multi-agent-systems",
+    "human-in-the-loop",
+    "knowledge-graph",
+    "neo4j",
+    "ai-governance",
+    "ephemeral-ui",
+    "zero-view-privacy",
+    "mcp",
+    "adversarial-audit"
+  ]
+}

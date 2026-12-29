@@ -1,0 +1,29 @@
+title: "[LOGIC-SOCKET] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **System-Mediated Formal Logic Calibration Socket (`T4*` / `T6`, Zero 1-on-1 Interaction).**
+        Submit a countermodel, refute single-origin premises (`N = 1`), or propose a strictly stronger logical criterion ($\mathcal{C}_+$). All communication takes place with the repository system and open peer review—never via 1-on-1 private correspondence with the author (**Maciej Grubel**).
+  - type: dropdown
+    id: target_theorem
+    attributes:
+      label: Target Proposition or Constitutional Axiom
+      options:
+        - "T1: KripkeKDNonCollapseAndAccountableOverride"
+        - "T2: StatutoryFloorAndPriorityInheritanceWithoutRbacLeak"
+        - "T3: BochenskiQuarantineAndTwoPersonSeparation"
+        - "T4*: LiveCoreMonotonicCalibration"
+        - "T5: HighStakesInstitutionalInstantiations (5A / 5B / 5C)"
+        - "T6: TemporalTrilemmaResolution_P9_P4_T4"
+        - "P8: UnchartedValidTopologyAxiom (Formal Consistency vs Statistical Prior)"
+        - "System-Wide Modal / Deontic / Temporal Consistency"
+    validations:
+      required: true
+  - type: textarea
+    id: formal_specification
+    attributes:
+      label: Formal Critique, Counterexample, or Stronger Criterion (C_+)
+      description: "Provide your logical formulation (SMT-LIB v2.6, Z3Py, modal/deontic semantics, or formal proof)."
+    validations:
+      required: true

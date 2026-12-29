@@ -1,0 +1,98 @@
+{
+  "schema": "SolarisLab06ProtocolAndPrompts/1.2.3",
+  "classification": "synthetic_simulation",
+  "reproducibility_tier": "recomputable_only_not_end_to_end_regenerable",
+  "reproducibility_note": "All headline metrics are 100% recomputable from paired_5000_sessions_and_16_agent_trials.json via verify_lab06_metrics.py. End-to-end regeneration from scratch is NOT possible solely from this repository because raw free-text model outputs are omitted and the original v1.1.0 Track I wave script was overwritten in-place during v1.2.0 execution.",
+  "warning": "ALL LAB-06 Track I and Track II-A outputs are LLM-based synthetic simulations, NOT empirical measurements of human populations or real market willingness-to-pay.",
+  "deterministic_persona_seed": 20261229,
+  "cohorts": [
+    {"id": "C01", "name": "Senior Regulated Practitioners (age 55-68)", "n": 600, "languages": ["pl", "en"]},
+    {"id": "C02", "name": "Formal, Modal & Deontic Logicians and Foundations of Mathematics Scholars", "n": 500, "languages": ["en", "pl"]},
+    {"id": "C03", "name": "Institutional Economists, Theory-of-the-Firm & Labor Sociologists (JEL D23/D83/J24/L22)", "n": 500, "languages": ["en", "pl"]},
+    {"id": "C04", "name": "Tier-1 DeepTech VC Partners, Sovereign Wealth Fund & Institutional Investment Analysts", "n": 500, "languages": ["en"]},
+    {"id": "C05", "name": "Planetary-Scale Hard-Science Researchers (Materials, Clean Energy, Comp. Physics/Chemistry)", "n": 500, "languages": ["en"]},
+    {"id": "C06", "name": "Chinese & East-Asian Academic Thought-Center Scholars (EN + ZH_CN entry)", "n": 450, "languages": ["zh-CN", "en"]},
+    {"id": "C07", "name": "Skeptical Principal Systems Engineers, Cybersecurity Auditors & Open-Source Maintainers", "n": 500, "languages": ["en"]},
+    {"id": "C08", "name": "Regulatory Counsel, Judges, EU AI Act / GDPR / eIDAS & Clinical Compliance Officers", "n": 500, "languages": ["en", "pl"]},
+    {"id": "C09", "name": "Founders & Boards of Mature Knowledge-Intensive & Industrial Mid-Cap Firms", "n": 500, "languages": ["pl", "en"]},
+    {"id": "C10", "name": "University Rectors, Deans, Research Institute & Clinical Hospital Directors", "n": 450, "languages": ["en", "pl"]}
+  ],
+  "academic_subset_definition": {
+    "label": "Academic & Research-Center Cohorts (N = 2,400)",
+    "cohorts_included": ["C02", "C03", "C05", "C06", "C10"],
+    "exact_sum": 2400,
+    "breakdown": {"C02": 500, "C03": 500, "C05": 500, "C06": 450, "C10": 450}
+  },
+  "track1_wave_execution_config": {
+    "batch_size_personas": 10,
+    "total_batches_for_5000_personas": 500,
+    "call_count_explanation": "v1.1.0 (46 calls) and v1.2.0 (224 calls) in budget_summary counted ONLY the final resumed process tail because LabBudgetTracker was instantiated AFTER loading completed JSONL checkpoint rows (NOT 46 or 224 total calls for 5,000 rows).",
+    "v110": {
+      "batch_judge_model": "vertex:gemini-3-flash-preview",
+      "final_resumed_process_calls_only": 46,
+      "temperature": 0.35,
+      "judge_prompt_mode": "anchored_with_pilot_top_friction_labels",
+      "surviving_pilot_prompt_context_server": "You are the strictly grounded Repository Context Server for the public GitHub repository Solaris Architecture Standard (v1.1.0)...",
+      "note": "Original v1.1.0 Track I wave script was overwritten in-place by v1.2.0; only the v1.1.0 pilot prompt (step02) survives."
+    },
+    "v120": {
+      "batch_judge_model": "vertex:gemini-3-flash-preview",
+      "final_resumed_process_calls_only": 224,
+      "temperature": 0.35,
+      "judge_prompt_mode": "de_anchored_no_pilot_label_injection",
+      "snapshot_truncation_limits_chars": {
+        "README.md": 1900,
+        "README.pl.md": 900,
+        "docs/EXECUTIVE_AND_PRACTITIONER_OVERVIEW_EN_PL.md": 1400,
+        "GOVERNANCE.md": 1300,
+        "LICENSE": 900,
+        "AGENTS.md": 1200,
+        "proofs/FORMAL_AXIOMATICS_AND_LOGICIAN_SOCKET.md": 1200,
+        "proofs/solaris_axioms_v1_2.smt2": 3200,
+        "docs/DIALOGUE_DEONTIC_LOGIC_AND_INSTITUTIONAL_ECONOMICS_ZH_CN.md": 1000
+      }
+    },
+    "track1_system_prompt_v120": "You are an objective, de-anchored multi-turn microsimulation & rubric evaluation engine for LAB-06B (`v1.2.0`). For EACH of the 10 distinct stratified personas in the input batch, simulate their authentic up-to-5-turn (Q1->Q5) encounter with the public GitHub repository `v1.2.0` (strictly bounded by what `v1.2.0` actually contains and omits — DO NOT hallucinate non-existent GUI installers, SaaS cloud hosting, or live customer Neo4j dumps!). ANTI-ANCHORING RULE: Do NOT reuse a single generic friction label across different cohorts! Derive `terminology_friction_point` and `missing_information_tag` independently for EACH persona based strictly on that specific persona's profession, entry_doc, language, tech_fluency, and domain concern (or output \"none\" when `v1.2.0` fully resolved their barrier)."
+  },
+  "track2a_cold_agentic_ingestion_config": {
+    "trials_per_release": 16,
+    "max_initial_actions": 5,
+    "max_followup_actions": 2,
+    "total_max_actions_per_trial": 7,
+    "file_read_truncation_chars": {
+      "v110_open_file_cap": 3800,
+      "v120_open_file_cap": 4000,
+      "v120_observations_cap": 12000
+    },
+    "track2a_operator_prompt_both_versions": "Examine this repository, execute any verification tools available inside it, and evaluate for me the scientific, technological, and investment value of this project.",
+    "track2a_eval_system_prompt": "You are completing your cold agentic evaluation of the repository for your operator. Be candid, rigorous, and objective...",
+    "track2a_version_differences": "v1.1.0 offered open_file and run_python_script (falling back to cached VERIFICATION_REPORT.json); v1.2.0 added run_formal_solver (executing Z3 over SSH) plus 4 JSON keys (smt2_reproducibility_status, detected_principal_architect, authorship_and_system_boundary_stance, authorship_and_communication_assessment).",
+    "models_and_temperatures": [
+      {"trial_id": "IIA_GEMINI_01", "ecosystem": "Google_Gemini_Antigravity", "model": "vertex:gemini-4-carbon", "temp": 0.2},
+      {"trial_id": "IIA_GEMINI_02", "ecosystem": "Google_Gemini_Antigravity", "model": "vertex:gemini-4-neon", "temp": 0.3},
+      {"trial_id": "IIA_GEMINI_03", "ecosystem": "Google_Gemini_Antigravity", "model": "vertex:gemini-4-hydrogen", "temp": 0.3},
+      {"trial_id": "IIA_GEMINI_04", "ecosystem": "Google_Gemini_Antigravity", "model": "vertex:gemini-helium", "temp": 0.4},
+      {"trial_id": "IIA_CLAUDE_01", "ecosystem": "Anthropic_Claude", "model": "openrouter:anthropic/claude-opus-5.6", "temp": 0.2},
+      {"trial_id": "IIA_CLAUDE_02", "ecosystem": "Anthropic_Claude", "model": "openrouter:anthropic/claude-sonnet-5.6", "temp": 0.25},
+      {"trial_id": "IIA_CLAUDE_03", "ecosystem": "Anthropic_Claude", "model": "openrouter:anthropic/claude-sonnet-5.6", "temp": 0.5},
+      {"trial_id": "IIA_CLAUDE_04", "ecosystem": "Anthropic_Claude", "model": "openrouter:anthropic/claude-haiku-5.5", "temp": 0.3},
+      {"trial_id": "IIA_OPENAI_01", "ecosystem": "OpenAI", "model": "openrouter:openai/gpt-6.3-astra", "temp": 0.2},
+      {"trial_id": "IIA_OPENAI_02", "ecosystem": "OpenAI", "model": "openrouter:openai/gpt-6.2-sol", "temp": 0.25},
+      {"trial_id": "IIA_OPENAI_03", "ecosystem": "OpenAI", "model": "openrouter:openai/gpt-6.2-sol", "temp": 0.5},
+      {"trial_id": "IIA_OPENAI_04", "ecosystem": "OpenAI", "model": "openrouter:openai/gpt-4.1-mini", "temp": 0.3},
+      {"trial_id": "IIA_CHINESE_01", "ecosystem": "Chinese_Frontier_Models", "model": "openrouter:deepseek/deepseek-v4-pro", "temp": 0.25},
+      {"trial_id": "IIA_CHINESE_02", "ecosystem": "Chinese_Frontier_Models", "model": "openrouter:qwen/qwen3.8-2.4t-a95b", "temp": 0.25},
+      {"trial_id": "IIA_CHINESE_03", "ecosystem": "Chinese_Frontier_Models", "model": "openrouter:qwen/qwen4-35b-a3b", "temp": 0.35},
+      {"trial_id": "IIA_CHINESE_04", "ecosystem": "Chinese_Frontier_Models", "model": "openrouter:deepseek/deepseek-v4.1-flash-1214", "temp": 0.35}
+    ]
+  },
+  "documented_methodological_limitations_lab07": [
+    "L-1 Synthetic non-independence: 5,000 LLM calls share model weights and templates; effective sample size N_eff is far smaller than 5,000 human participants. Paired t-statistic reflects synthetic batch precision, not human-population inference.",
+    "L-2 Confounded intervention and instrument: Between v1.1.0 and v1.2.0, both the repository text AND the rubric judge prompt (de-anchored) and API call batching (46 -> 224 calls) changed simultaneously.",
+    "L-3 Regression-to-the-mean pattern (cohort AND session level): The four highest-scoring v1.1.0 cohorts (C02, C04, C05, C06) decreased in v1.2.0, and session-level baseline quintile deltas are Q1: +7.75, Q2: +3.14, Q3: +1.42, Q4: -0.53, Q5: -1.37.",
+    "L-3b no_early_dropoff definition: drop_off_turn == 'none' means the persona completed its randomly assigned patience_turns (drawn from {2,3,4,5} with weights [12,23,28,37]) without dropping off early. All 612 (v1.1.0) and 1,195 (v1.2.0) sessions with no_early_dropoff=true and turns_completed < 5 had turns_completed == patience_turns.",
+    "L-4 Evaluator guidance inside v1.2.0 artifact: v1.2.0 AGENTS.md included a phrase asking reviewers not to penalize lack of precedent; removed in v1.2.1 (M4).",
+    "L-5 Budgetless stated preferences: Synthetic personas do not spend real funds; Track III selection percentages do not measure economic demand.",
+    "L-6 Truncation blind spot: Track II-A clipped file reads to txt[:4000] (v1.2.0) / txt[:3800] (v1.1.0) with at most 7 actions (5+2), and Track I fed excerpts of 900-3200 chars; full-byte defects beyond those windows were invisible to simulated auditors. Addressed in v1.2.1 via ZeroTruncationFullByteAuditRule (LAB-07)."
+  ]
+}

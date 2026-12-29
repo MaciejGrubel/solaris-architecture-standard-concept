@@ -1,0 +1,42 @@
+{
+  "title": "Solaris Architecture Standard (P9-P1): Graph-Based Scientific Collaboration, Dual-Solver Deontic Verification, and Specialist Competence Keys",
+  "upload_type": "software",
+  "publication_date": "2026-12-29",
+  "version": "1.2.3",
+  "creators": [
+    {
+      "name": "Grubel, Maciej",
+      "affiliation": "Itamar Research Group"
+    },
+    {
+      "name": "Itamar Research Group"
+    }
+  ],
+  "license": "Apache-2.0 AND CC-BY-SA-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "description": "<p><strong>Solaris Architecture Standard (P9 &rarr; P1, v1.2.3)</strong> authored by <strong>Maciej Grubel</strong> (<em>Itamar Research Group</em>). Provides a finite unrolled <code>SMT-LIB v2.6</code> suite (<code>T1</code>, <code>T2</code>, <code>T3</code>, unified <code>T4*+T6</code>, <code>T5</code>: <code>29/29</code> obligations in both <code>Z3 5.5.0</code> and <code>cvc5 1.5.0</code>, <code>0</code> <code>unknown</code> verdicts; <code>17/17</code> whole-conjunction assertions killed, while individual conjunct mutation leaves <code>34/77</code> deletions and <code>17/77</code> negations unchanged) and seven laboratories (<code>LAB-01</code>&ndash;<code>LAB-07</code>), including sanitized <code>synthetic_simulation</code> data for <code>LAB-06</code> and cross-ecosystem adversarial audit documentation in <code>LAB-07</code>. Dual-licensed under <code>Apache-2.0</code> (code/schemas/proofs/labs) and <code>CC-BY-SA-4.0</code> (prose) per <code>REUSE.toml</code>. Authorship Priority Commitment SHA-256: <code>9e0ac692874743c23ccacdc071893a66908d2d202793a66f23eb6ff30fe9a946</code>.</p>",
+  "keywords": [
+    "scientific collaboration",
+    "institutional economics",
+    "JEL:D23",
+    "JEL:D83",
+    "JEL:J24",
+    "JEL:O33",
+    "deontic logic",
+    "SMT-LIB",
+    "Z3",
+    "cvc5",
+    "mutation testing",
+    "competence key",
+    "zero-view privacy"
+  ],
+  "notes": "Dual-licensed under Apache-2.0 (code/schemas/proofs/labs) and CC-BY-SA-4.0 (narrative prose) with REUSE.toml mapping and full texts in LICENSES/. Includes Additional Permission clarifying no ShareAlike contamination of adopter domain graphs.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/MaciejGrubel/solaris-architecture-standard-concept/tree/v1.2.3",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

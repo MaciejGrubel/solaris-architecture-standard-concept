@@ -1,0 +1,52 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "identifier": "solaris-architecture-standard-concept-v1.2.3",
+  "name": "Solaris Architecture Standard (P9-P1)",
+  "version": "1.2.3",
+  "datePublished": "2026-12-29",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Maciej",
+      "familyName": "Grubel",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Itamar Research Group"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Itamar Research Group"
+    }
+  ],
+  "license": "https://spdx.org/licenses/Apache-2.0.html AND https://spdx.org/licenses/CC-BY-SA-4.0.html",
+  "programmingLanguage": [
+    "Python 3.12",
+    "SMT-LIB v2.6 (Z3 5.5.0 / cvc5 1.5.0)",
+    "Cypher (Neo4j)",
+    "JavaScript (ES2024)"
+  ],
+  "applicationCategory": [
+    "Institutional Economics",
+    "Multi-Agent Governance",
+    "Formal Verification (Deontic Logic)",
+    "Computational Social Science",
+    "Organizational Knowledge Graphs"
+  ],
+  "description": "Open P9->P1 architectural proposition and seven laboratories (LAB-01..LAB-07) authored by Maciej Grubel (Itamar Research Group). Dual-solver verified SMT-LIB v2.6 suite (5 scopes with unified T4*+T6, 29/29 obligations in Z3 5.5.0 and cvc5 1.5.0, 17/17 whole-conjunction assertions killed; 34/77 deletions and 17/77 negations unchanged per conjunct), hardened Zero-PII K1/K2 scanner, rebuilt synthetic LAB-02, recomputable LAB-06 synthetic_simulation, and LAB-07 cross-ecosystem adversarial audit. Authorship Commitment SHA-256: 9e0ac692874743c23ccacdc071893a66908d2d202793a66f23eb6ff30fe9a946.",
+  "keywords": [
+    "institutional-economics",
+    "deontic-logic",
+    "smt-lib",
+    "z3-solver",
+    "cvc5",
+    "mutation-testing",
+    "competence-key",
+    "ephemeral-ui",
+    "zero-view-privacy",
+    "adversarial-audit"
+  ],
+  "codeRepository": "https://github.com/MaciejGrubel/solaris-architecture-standard-concept",
+  "url": "https://github.com/MaciejGrubel/solaris-architecture-standard-concept"
+}

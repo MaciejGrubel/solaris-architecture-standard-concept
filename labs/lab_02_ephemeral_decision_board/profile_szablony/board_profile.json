@@ -1,0 +1,52 @@
+{
+  "schema": "SolarisBoardProfile/2.0",
+  "profile_id": "helios_synthetic_reference_v121",
+  "owner_display_name": "Helios Reference Steward (Synthetic)",
+  "board_title": "Adaptacyjna Plansza Operacyjna Solaris LAB-02 (Helios Synthetic)",
+  "board_subtitle": "Projekcja P9 → P1 | A3 ↔ A0 | Serwerowa Redakcja Spotkaniowa | 100% Dane Syntetyczne",
+  "columns": [
+    {
+      "key": "solaris",
+      "label_pl": "Solaris (P6–P9)",
+      "exec_symbol": "VerifiedDomainGraph",
+      "description_pl": "Warstwa ontologii, aksjomatyki formalnej SMT/Z3 i zasad ustrojowych.",
+      "color": "#38bdf8",
+      "bg_color": "rgba(56, 189, 248, 0.08)",
+      "meeting_visible": true
+    },
+    {
+      "key": "laboratorium",
+      "label_pl": "Laboratorium (P3–P6)",
+      "exec_symbol": "StagingGraph",
+      "description_pl": "Środowisko walidacyjne eksperymentów, testów automatycznych i metryk.",
+      "color": "#34d399",
+      "bg_color": "rgba(52, 211, 153, 0.08)",
+      "meeting_visible": true
+    },
+    {
+      "key": "helios_commons",
+      "label_pl": "Konsorcjum Helios (P2–P5)",
+      "exec_symbol": "FederatedCommons",
+      "description_pl": "Fikcyjny węzeł badawczy metrologii materiałów (helios-metrology.example.org).",
+      "color": "#a78bfa",
+      "bg_color": "rgba(167, 139, 250, 0.08)",
+      "meeting_visible": true
+    },
+    {
+      "key": "owner_private",
+      "label_pl": "Enklawa Prywatna (Kanarek)",
+      "exec_symbol": "RestrictedSovereignAxiom",
+      "description_pl": "Wyłącznie syntetyczne rekordy kanarkowe (RFC 5737) — wycinane w trybie Spotkanie.",
+      "color": "#f59e0b",
+      "bg_color": "rgba(245, 158, 11, 0.09)",
+      "meeting_visible": false
+    }
+  ],
+  "neo4j_shared_uri": null,
+  "neo4j_owner_uri": null,
+  "extra_redaction_patterns": [
+    "SYNTHETIC-NDA-\\d+",
+    "198\\.51\\.100\\.\\d+",
+    "canary-vault\\.example\\.invalid"
+  ]
+}
